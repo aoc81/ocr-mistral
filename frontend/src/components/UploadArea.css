@@ -1,0 +1,47 @@
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #cbd5e1;
+  font-weight: 500;
+}
+
+.upload-area {
+  border: 2px dashed #475569;
+  border-radius: 12px;
+  padding: 3rem;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s;
+  background: rgba(15, 23, 42, 0.5);
+}
+
+.upload-area:hover {
+  border-color: #a78bfa;
+}
+
+.upload-area.dragover {
+  border-color: #ec4899;
+  background: rgba(167, 139, 250, 0.1);
+}
+
+.upload-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  opacity: 0.5;
+}
+
+.upload-hint {
+  color: #64748b;
+  font-size: 0.875rem;
+  margin-top: 0.5rem;
+}
+
+.file-info {
+  margin-top: 1rem;
+  color: #cbd5e1;
+}
+
